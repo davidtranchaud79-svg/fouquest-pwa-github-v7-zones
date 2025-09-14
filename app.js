@@ -1,6 +1,6 @@
 /* Fouques’t Suite v9.1 — Pro PWA — app.js v7 (zones dynamiques + GET writes) */
 const DEFAULT_CONFIG = {
-  apiBaseUrl: 'https://script.google.com/macros/s/AKfycbzGKiE28W7peOAyDl3C1mBzif8Y9Qhcfr7qlOHS5CDkBbWncC0Fz1hC4HIwRytrhTcvmQ/exec',
+  apiBaseUrl: 'https://script.google.com/macros/s/AKfycbwPMFw8NYOwz0zZ1C87RG_jy13XNq4Z3k_WwHFNAR9HIA3vtUcdqNDRKThmB10MIIKnKw/exec',
   apiKey: localStorage.getItem('fs_key') || '',
 };
 function appState(){
